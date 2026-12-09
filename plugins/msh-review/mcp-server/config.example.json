@@ -1,0 +1,18 @@
+{
+  "host": "127.0.0.1",
+  "port": 8765,
+  "odoo": {
+    "url": "https://www.odoo.com",
+    "db": "openerp",
+    "login": "you@example.com",
+    "api_key_file": "~/.config/msh-review/odoo_api_key"
+  },
+  "github": {
+    "token_file": "~/.config/msh-review/github_token",
+    "repos": [
+      "odoo/odoo",
+      "odoo/enterprise"
+    ],
+    "data_dir": "~/odoo-review-data"
+  }
+}

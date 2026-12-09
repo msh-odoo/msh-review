@@ -1,0 +1,11 @@
+{
+  "name": "msh-review-tools",
+  "owner": { "name": "Mohammed Shekha" },
+  "plugins": [
+    {
+      "name": "msh-review",
+      "source": "./plugins/msh-review",
+      "description": "Reviewer-persona PR review for Odoo website modules, built from real review comments in odoo/odoo"
+    }
+  ]
+}

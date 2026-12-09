@@ -1,0 +1,8 @@
+{
+  "name": "msh-review",
+  "description": "Reviews Odoo PRs against their Odoo task (/msh-review, /msh-re-review) through a local MCP server that keeps the Odoo and GitHub tokens; also learns reviewer personas from real review comments",
+  "version": "0.2.0",
+  "author": {
+    "name": "Mohammed Shekha"
+  }
+}

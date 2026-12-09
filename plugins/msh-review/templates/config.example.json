@@ -1,0 +1,14 @@
+{
+  "repo": "odoo/odoo",
+  "reviewers": ["your-login", "belgium-reviewer-1", "belgium-reviewer-2"],
+  "first_reviewer": "your-login",
+  "since": "2024-04-01",
+  "min_branch": null,
+  "module_prefixes": ["website", "html_editor", "html_builder", "web_editor"],
+  "check_files": true,
+  "bot_logins": ["robodoo", "fw-bot", "C3POBot"],
+  "overlap_days": 7,
+  "keychain_service": "github-mcp",
+  "min_comment_chars": 15,
+  "batch_chars": 60000
+}

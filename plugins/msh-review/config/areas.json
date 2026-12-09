@@ -1,0 +1,33 @@
+{
+  "_doc": "Review areas. An area runs when its skill exists in skills/<skill>/SKILL.md OR learned rules exist for one of its categories. 'paths' are fnmatch globs on repo paths ('*' also matches '/'). 'when': 'stable_branch' runs only when the PR targets a stable branch (not master). 'always': true runs on every PR and also receives files no other area covers.",
+  "areas": [
+    {"area": "general", "skill": "odoo-general", "always": true,
+     "categories": ["commit-pr-hygiene", "other"], "paths": []},
+    {"area": "python", "skill": "odoo-python",
+     "categories": [], "paths": ["*.py"]},
+    {"area": "orm", "skill": "odoo-orm",
+     "categories": ["orm-performance", "data-model"],
+     "paths": ["*/models/*.py", "*/wizard/*.py", "*/report/*.py", "*/__manifest__.py", "*/data/*.xml"]},
+    {"area": "security", "skill": "odoo-security",
+     "categories": ["security"],
+     "paths": ["*/controllers/*.py", "*/security/*", "*/models/*.py", "*/views/*.xml"]},
+    {"area": "website", "skill": "odoo-website",
+     "categories": ["controllers-routes", "qweb-templates"],
+     "paths": ["addons/website*/*"]},
+    {"area": "frontend", "skill": "odoo-frontend",
+     "categories": ["frontend-js", "scss-ui"],
+     "paths": ["*/static/src/*.js", "*/static/src/*.ts", "*/static/src/*.scss", "*/static/src/*.xml"]},
+    {"area": "xml", "skill": "odoo-xml",
+     "categories": ["views-xml"],
+     "paths": ["*/views/*.xml", "*/data/*.xml", "*/report/*.xml"]},
+    {"area": "tests", "skill": "odoo-tests",
+     "categories": ["tests"],
+     "paths": ["*/tests/*"]},
+    {"area": "stable-policy", "skill": "odoo-stable-policy", "when": "stable_branch",
+     "categories": ["stable-policy"],
+     "paths": ["*/models/*.py", "*/__manifest__.py", "*/migrations/*", "*/data/*.xml", "*/views/*.xml"]},
+    {"area": "i18n", "skill": "odoo-i18n",
+     "categories": ["translations"],
+     "paths": ["*.po", "*.pot", "*.py", "*.xml", "*.js"]}
+  ]
+}
